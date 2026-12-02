@@ -29,6 +29,8 @@ export const Hero: React.FC = () => {
 
           <a
             href={PROFILE.resumePdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             download="Bhanu_Prasad_Resume.pdf"
             className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-surface px-5 py-3 text-sm font-medium text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-surface-elevated"
           >

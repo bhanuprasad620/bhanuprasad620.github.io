@@ -41,6 +41,8 @@ export const Navbar: React.FC = () => {
           ))}
           <a
             href={PROFILE.resumePdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             download="Bhanu_Prasad_Resume.pdf"
             className="inline-flex items-center gap-1.5 rounded-md border border-white/15 px-3 py-1.5 text-xs font-medium text-[#F4F4F5] transition-colors hover:border-accent/60 hover:text-accent"
           >
@@ -75,6 +77,8 @@ export const Navbar: React.FC = () => {
             ))}
             <a
               href={PROFILE.resumePdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               download="Bhanu_Prasad_Resume.pdf"
               className="mt-2 inline-flex w-fit items-center gap-2 rounded-md border border-white/15 px-3.5 py-2 text-xs font-medium text-[#F4F4F5]"
             >

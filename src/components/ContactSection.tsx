@@ -29,6 +29,8 @@ export const ContactSection: React.FC = () => {
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href={PROFILE.resumePdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 download="Bhanu_Prasad_Resume.pdf"
                 className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-[#0B0C0F] transition-colors hover:bg-accent-hover"
               >
